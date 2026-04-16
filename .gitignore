@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.mcpregistry_*
+mcp-registry-key.pem
